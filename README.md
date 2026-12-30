@@ -18,3 +18,12 @@ URL letti dalle app:
 
 - Soul: https://github.com/ginphreak-git/site-urls/raw/main/apps/Soul-Android-0.1.0.apk
 - PZ8: https://github.com/ginphreak-git/site-urls/raw/main/apps/PZ8-Android-0.1.0.apk
+
+## App Fire TV (Vega OS)
+
+Pacchetti `.vpkg`: armv7 per le chiavette Fire TV con Vega OS, aarch64 per i dispositivi a 64 bit.
+
+- Soul armv7: https://github.com/ginphreak-git/site-urls/raw/main/apps/Soul-FireTV-0.1.0-build100-armv7.vpkg
+- Soul aarch64: https://github.com/ginphreak-git/site-urls/raw/main/apps/Soul-FireTV-0.1.0-build100-aarch64.vpkg
+- PZ8 armv7: https://github.com/ginphreak-git/site-urls/raw/main/apps/PZ8-FireTV-0.1.0-build100-armv7.vpkg
+- PZ8 aarch64: https://github.com/ginphreak-git/site-urls/raw/main/apps/PZ8-FireTV-0.1.0-build100-aarch64.vpkg
